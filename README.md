@@ -17,6 +17,9 @@ Os objetivos deste estudo foram:
 - Organizar uma base de conhecimento reutilizável para futuras consultas.
 
 ---
+<img width="1761" height="939" alt="NotebookLM Mind Map" src="https://github.com/user-attachments/assets/20b5283b-3b44-423c-80d2-12d30535d42b" />
+<img width="540" height="622" alt="imagem (3)" src="https://github.com/user-attachments/assets/ec4a35cf-3918-4627-b5c9-b1f7fcf4bcfe" />
+
 
 # 📖 Curadoria de Fontes
 
